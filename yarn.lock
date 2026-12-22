@@ -5724,9 +5724,9 @@ q@^1.5.1:
   integrity sha512-kV/CThkXo6xyFEZUugw/+pIOywXcDbFYgSct5cT3gqlbkBE1SJdwy6UQoZvodiWF/ckQLZyDE/Bu1M6gVu5lVw==
 
 quasar@^2.16.0:
-  version "2.17.4"
-  resolved "https://registry.yarnpkg.com/quasar/-/quasar-2.17.4.tgz#28da646532ae91b919ede0297358e95e194d9973"
-  integrity sha512-EqfV7taxfHIGN9gTwpwRayF6VMxk2I7ztapTwr+A1h22Jop4gNpl40HDuNtjpKbXaw/ZsIBK9cbch0aXDCGhNg==
+  version "2.37.0"
+  resolved "https://registry.yarnpkg.com/quasar/-/quasar-2.37.0.tgz#8baf34172320951166acf3f1cdbcbdcc88bd6f7c"
+  integrity sha512-YerF4HWM5DyW3n2xcRHGHRkKUS4P8yTPNvFp8OvRe4GU+4ACid+a5P/76WTTH93YwxS/nUu1AmlUVBxk7X582w==
 
 queue-microtask@^1.2.2:
   version "1.2.3"
