@@ -43,7 +43,7 @@
     "globals": "^15.13.0",
     "jsdom": "^25.0.1",
     "nodemon": "^3.1.7",
-    "standard-version": "^9.5.0",
+    "commit-and-tag-version": "^9.5.0",
     "ts-node": "^10.9.2",
     "ts-node-dev": "^2.0.0",
     "typescript": "^5.7.2",
